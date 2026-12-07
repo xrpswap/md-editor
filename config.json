@@ -1,0 +1,13 @@
+{
+  "port": 3100,
+  "readTokens": [
+    "read-token-example"
+  ],
+  "writeTokens": [
+    "write-token-example"
+  ],
+  "adminTokens": [
+    "admin-token-example"
+  ],
+  "maxHistory": 5
+}

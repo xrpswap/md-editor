@@ -1,0 +1,6 @@
+{
+  "name": "Markdown 共享文档",
+  "description": "极简零依赖共享 Markdown 在线查看与编辑工具，支持三级 Token 权限与历史版本滚动回滚。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
